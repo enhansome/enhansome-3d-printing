@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-30T22:32:11.914Z",
+    "last_updated": "2026-12-02T06:53:43.681Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome 3D printing resources",
@@ -10,10 +10,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-25T19:48:13Z",
-      "open_issues": 12,
+      "open_issues": 13,
       "owner": "ad-si",
       "repo": "awesome-3d-printing",
-      "stars": 2128,
+      "stars": 2147,
       "topics": [
         "3d",
         "3d-printer",
